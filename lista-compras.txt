@@ -1,1 +1,3 @@
 coca-cola 600ml
+Producto 2
+Producto 3
